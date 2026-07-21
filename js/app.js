@@ -85,6 +85,19 @@ const products = [
     downloadUrl: 'https://drive.google.com/file/d/1PNcWYNYUXKR4614TB-DKGdAMy7TeJqPh/view?usp=drive_link',
     features: ['Lector de Barras', 'Etiquetas Imprimibles', 'Alertas de Stock', 'Multi-almacén', 'Reportes de Movimiento', 'Gestión Proveedores'],
     category: 'Inventario'
+  },
+  {
+    id: 'nestaflow',
+    name: 'NestaFlow',
+    tagline: 'Alquileres Vacacionales & Airbnb',
+    description: 'Sistema especializado para la gestión de propiedades vacacionales y alquileres temporales (Airbnb, Booking, VRBO). Calendario interactivo de reservas, control de huéspedes, check-in/check-out, gestión de limpieza y mantenimiento, KPIs de ocupación e ingresos (ADR, RevPAR), y cálculo automático de tarifas por temporada.',
+    price: 150,
+    image: 'assets/products/nestaflow.png',
+    pdf: 'pdfs/nestaflow.pdf',
+    pdfLabel: 'Manual de Usuario',
+    downloadUrl: 'https://drive.google.com/file/d/12hv8qrzRKwwK8u9hxkl74cnWgZXmrUln/view?usp=drive_link',
+    features: ['Calendario Reservas', 'Control de Huéspedes', 'Check-in / Check-out', 'Gestión de Limpieza', 'KPIs Ocupación', 'Tarifas Temporada'],
+    category: 'Hospedaje'
   }
 ];
 
@@ -350,7 +363,7 @@ function initTypingEffect() {
     'Primer mes completamente gratis.',
     'Licencias de por vida. Un solo pago.',
     'Soporte técnico dedicado vía WhatsApp.',
-    '6 soluciones para 6 industrias diferentes.',
+    '7 soluciones para 7 industrias diferentes.',
     'Diseñado en Venezuela. Hecho con pasión.'
   ];
 
